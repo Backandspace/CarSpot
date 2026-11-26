@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<resources>
+    <string name="firestore_database_id" translatable="false">ai-studio-android-carspotr-02789b97-d80d-4002-8f57-3252991cfa69</string>
+    <string name="recaptcha_site_key" translatable="false">6LdXszMuAAAAANQa8K5GEryIeFy45narI0E0YOj9</string>
+</resources>

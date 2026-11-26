@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">CarSpot RO</string>
+
+    <!-- Auth -->
+    <string name="auth_tagline">Harta mașinilor rare din România</string>
+    <string name="auth_subtitle">Fotografiază supercar-uri la locația ta GPS, lasă AI-ul să recunoască automat modelul și explorează spot-urile pe hartă.</string>
+    <string name="auth_sign_in_google">Continuă cu Google</string>
+    <string name="auth_signing_in">Se autentifică…</string>
+    <string name="auth_feature_map">Hartă Live RO</string>
+    <string name="auth_feature_ai">Recunoaștere AI</string>
+    <string name="auth_feature_gps">GPS &amp; Filtru Oră</string>
+
+    <!-- Navigation -->
+    <string name="nav_map">Hartă</string>
+    <string name="nav_feed">Feed</string>
+    <string name="nav_garage">Garaj</string>
+
+    <!-- Map & Filter -->
+    <string name="search_placeholder">Caută marcă, model sau oraș…</string>
+    <string name="filter_all">Toate</string>
+    <string name="filter_24h">24h</string>
+    <string name="filter_7d">7 zile</string>
+    <string name="filter_30d">30 zile</string>
+    <string name="filter_custom">Dată / Oră</string>
+    <string name="filter_title">Filtru Dată, Oră &amp; Raritate</string>
+    <string name="filter_reset">Resetează</string>
+    <string name="filter_apply">Aplică filtrele</string>
+    <string name="cd_center_romania">Centrează harta pe România</string>
+    <string name="cd_my_location">Centrează pe locația mea GPS</string>
+    <string name="cd_toggle_map_style">Schimbă stilul hărții</string>
+    <string name="cd_open_filters">Deschide filtrele după dată și oră</string>
+    <string name="cd_add_spot">Adaugă o mașină rară</string>
+    <string name="cd_close">Închide</string>
+
+    <!-- Add Spot -->
+    <string name="add_spot_title">Încarcă un Spot Nou</string>
+    <string name="add_spot_take_photo">Fă o poză</string>
+    <string name="add_spot_pick_gallery">Alege din galerie</string>
+    <string name="add_spot_ai_analyzing">AI recunoaște modelul mașinii…</string>
+    <string name="add_spot_ai_reanalyze">Re-analizează AI</string>
+    <string name="add_spot_publish">Publică pe hartă</string>
+    <string name="add_spot_publishing">Se publică…</string>
+    <string name="add_spot_refresh_gps">Actualizează GPS</string>
+    <string name="add_spot_grant_gps">Activează GPS</string>
+
+    <!-- Garage & Account -->
+    <string name="garage_title">Garajul Meu</string>
+    <string name="sign_out">Deconectare</string>
+    <string name="delete_spot">Șterge spot</string>
+    <string name="view_on_map">Vezi pe hartă</string>
+</resources>
